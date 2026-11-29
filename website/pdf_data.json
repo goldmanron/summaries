@@ -219,50 +219,59 @@
         "by_lecture": {
             "pdfs": [
                 {
-                    "title": "Lecture 1: SSSP by scaling",
-                    "from": "C:\\University\\Semester 7\\Advanced Topics in Algorithms\\lecs\\_work\\ata_lec1-3_gemini_parts\\ata_lec1-3_gemini_1.pdf"
+                    "title": "Negative-weight SSSP by scaling",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic1.pdf"
                 },
                 {
-                    "title": "Lecture 2: Restricted SSSP",
-                    "from": "C:\\University\\Semester 7\\Advanced Topics in Algorithms\\lecs\\_work\\ata_lec1-3_gemini_parts\\ata_lec1-3_gemini_2.pdf"
+                    "title": "Low-diameter decomposition",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic2.pdf"
                 },
                 {
-                    "title": "Lecture 3: LDD and LLRZ",
-                    "from": "C:\\University\\Semester 7\\Advanced Topics in Algorithms\\lecs\\_work\\ata_lec1-3_gemini_parts\\ata_lec1-3_gemini_3.pdf"
+                    "title": "Strongly polynomial SSSP (LLRZ)",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic3.pdf"
                 },
                 {
-                    "title": "Lecture 4: LLRZ and conductance",
-                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_lec4/ata_lec4.pdf"
+                    "title": "Conductance, cut metrics, Bourgain and flows",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic4.pdf"
                 },
                 {
-                    "title": "Lecture 5: cut metrics, Bourgain, flows and cut-matching",
-                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_lec5/ata_lec5.pdf"
+                    "title": "The cut-matching game",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic5.pdf"
+                },
+                {
+                    "title": "Approximate sparse cut",
+                    "from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topic6.pdf"
                 }
             ]
         },
         "lectures": [
             {
-                "title": "Lecture 1: SSSP by scaling",
+                "title": "Negative-weight SSSP by scaling",
                 "URL": "summaries/advanced_algorithms/by_lecture/1.pdf"
             },
             {
-                "title": "Lecture 2: Restricted SSSP",
+                "title": "Low-diameter decomposition",
                 "URL": "summaries/advanced_algorithms/by_lecture/2.pdf"
             },
             {
-                "title": "Lecture 3: LDD and LLRZ",
+                "title": "Strongly polynomial SSSP (LLRZ)",
                 "URL": "summaries/advanced_algorithms/by_lecture/3.pdf"
             },
             {
-                "title": "Lecture 4: LLRZ and conductance",
+                "title": "Conductance, cut metrics, Bourgain and flows",
                 "URL": "summaries/advanced_algorithms/by_lecture/4.pdf"
             },
             {
-                "title": "Lecture 5: cut metrics, Bourgain, flows and cut-matching",
+                "title": "The cut-matching game",
                 "URL": "summaries/advanced_algorithms/by_lecture/5.pdf"
+            },
+            {
+                "title": "Approximate sparse cut",
+                "URL": "summaries/advanced_algorithms/by_lecture/6.pdf"
             }
         ],
-        "URL_from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_merged/ata_merged.pdf"
+        "URL_from": "C:/University/Semester 7/Advanced Topics in Algorithms/lecs/ata_topics/ata_topics.pdf",
+        "lectures_button": "לפי נושאים"
     },
     "network_algorithms": {
         "display_name": "אלגוריתמים ברשתות",
