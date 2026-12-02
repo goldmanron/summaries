@@ -375,6 +375,10 @@
                 {
                     "title": "Week 5: File systems",
                     "from": "C:/University/Semester 7/Operating Systems/lecs/os_week5/os_week5.pdf"
+                },
+                {
+                    "title": "Week 6: Filesystems and crash consistency",
+                    "from": "C:/University/Semester 7/Operating Systems/lecs/os_week6/os_week6.pdf"
                 }
             ]
         },
@@ -398,6 +402,10 @@
             {
                 "title": "Week 5: File systems",
                 "URL": "summaries/operating_systems/by_lecture/5.pdf"
+            },
+            {
+                "title": "Week 6: Filesystems and crash consistency",
+                "URL": "summaries/operating_systems/by_lecture/6.pdf"
             }
         ],
         "URL_from": "C:/University/Semester 7/Operating Systems/lecs/os_merged/os_merged.pdf"
