@@ -60,11 +60,11 @@
         בחרו תחום כדי לראות את הקורסים שלו.
 
 
-        <!-- <div style="display: flex; justify-content: space-evenly; margin-top: 20px;">
+        <div style="display: flex; justify-content: space-evenly; margin-top: 20px;">
           <div class="pdf-button-container gradient-lightblue">
-              <a class="pdf-button" href="https://yeahboyyyyy.github.io/" target="_blank">לעמוד הראשי</a>
+              <a class="pdf-button" href="https://goldmanron.github.io/">לעמוד הראשי</a>
           </div>
-        </div> -->
+        </div>
 
         <div class="mobile-contact">
             <br>
@@ -76,7 +76,7 @@
                 </div>
 
                 <div class="pdf-button-container gradient-gmail">
-                    <a class="mobile-contact-button text-gmail" href="mailto:???" target="_blank">Gmail</a>
+                    <a class="mobile-contact-button text-gmail" href="mailto:ronmg01212@gmail.com" target="_blank">Gmail</a>
                 </div>
 
                 <div class="pdf-button-container gradient-whatsapp">
@@ -255,7 +255,7 @@
       
         <div class="pdf-button-container gradient-teal3">
             <a class="pdf-button" href="summaries/advanced_algorithms/advanced_algorithms.pdf" target="_blank">נושאים מתקדמים באלגוריתמים</a>
-        <button class="lectures-toggle" title="לפי הרצאות" onclick="openPopup('lectures_advanced_algorithms')">לפי הרצאות</button>
+        <button class="lectures-toggle" title="לפי נושאים" onclick="openPopup('lectures_advanced_algorithms')">לפי נושאים</button>
         <div class="tooltip">
             <img src="icon/construction.png">
             <span class="tooltiptext">בבנייה.<br></span>
@@ -376,7 +376,7 @@
             </li>
             
             <li class="icon-content">
-              <a data-social="gmail" aria-label="Gmail" href="mailto:???" target="_blank">
+              <a data-social="gmail" aria-label="Gmail" href="mailto:ronmg01212@gmail.com" target="_blank">
                 <div class="filled"></div>
                 <svg xml:space="preserve" viewBox="0 0 24 24" class="bi bi-gmail" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">
                   <path fill="currentColor" d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z"></path>
@@ -433,28 +433,34 @@
                 <div class="pdf-button-container gradient-red-computational_complexity">
                     <a class="pdf-button" href="summaries/complexity/by_lecture/6.pdf" target="_blank">שבוע 6: IP = PSPACE ואלגוריתמי קירוב</a>
                 </div><br>
+                <div class="pdf-button-container gradient-red-computational_complexity">
+                    <a class="pdf-button" href="summaries/complexity/by_lecture/7.pdf" target="_blank">שבוע 7: בעיות הבטחה וקושי קירוב</a>
+                </div><br>
                 <button class="popup-close-button" onclick="closePopup(null, 'lectures_computational_complexity')">Close</button>
             </div>
         </div>
     
         <div class="popup-overlay" id="lectures_advanced_algorithms" onclick="closePopup(event, 'lectures_advanced_algorithms')">
             <div class="popup-content lectures-popup" onclick="event.stopPropagation()">
-                <h2>נושאים מתקדמים באלגוריתמים: לפי הרצאות</h2>
+                <h2>נושאים מתקדמים באלגוריתמים: לפי נושאים</h2>
                 
                 <div class="pdf-button-container gradient-teal3">
-                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/1.pdf" target="_blank">Lecture 1: SSSP by scaling</a>
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/1.pdf" target="_blank">Negative-weight SSSP by scaling</a>
                 </div><br>
                 <div class="pdf-button-container gradient-teal3">
-                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/2.pdf" target="_blank">Lecture 2: Restricted SSSP</a>
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/2.pdf" target="_blank">Low-diameter decomposition</a>
                 </div><br>
                 <div class="pdf-button-container gradient-teal3">
-                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/3.pdf" target="_blank">Lecture 3: LDD and LLRZ</a>
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/3.pdf" target="_blank">Strongly polynomial SSSP (LLRZ)</a>
                 </div><br>
                 <div class="pdf-button-container gradient-teal3">
-                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/4.pdf" target="_blank">Lecture 4: LLRZ and conductance</a>
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/4.pdf" target="_blank">Conductance, cut metrics, Bourgain and flows</a>
                 </div><br>
                 <div class="pdf-button-container gradient-teal3">
-                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/5.pdf" target="_blank">Lecture 5: cut metrics, Bourgain, flows and cut-matching</a>
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/5.pdf" target="_blank">The cut-matching game</a>
+                </div><br>
+                <div class="pdf-button-container gradient-teal3">
+                    <a class="pdf-button" href="summaries/advanced_algorithms/by_lecture/6.pdf" target="_blank">Approximate sparse cut</a>
                 </div><br>
                 <button class="popup-close-button" onclick="closePopup(null, 'lectures_advanced_algorithms')">Close</button>
             </div>
@@ -495,6 +501,9 @@
                 </div><br>
                 <div class="pdf-button-container gradient-orange1">
                     <a class="pdf-button" href="summaries/operating_systems/by_lecture/5.pdf" target="_blank">Week 5: File systems</a>
+                </div><br>
+                <div class="pdf-button-container gradient-orange1">
+                    <a class="pdf-button" href="summaries/operating_systems/by_lecture/6.pdf" target="_blank">Week 6: Filesystems and crash consistency</a>
                 </div><br>
                 <button class="popup-close-button" onclick="closePopup(null, 'lectures_operating_systems')">Close</button>
             </div>
